@@ -1,0 +1,8 @@
+*
+!.gitignore
+!*.md
+!LICENSE.txt
+!docs/
+!docs/img/
+!docs/img/*.svg
+!docs/img/*.webp

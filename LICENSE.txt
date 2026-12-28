@@ -1,0 +1,21 @@
+QuarkyzCode, parties faites par Quarkyz
+© 2026 Quarkyz. Tous droits réservés.
+
+Ce texte concerne l'accueil, l'éditeur visuel, le créateur de bots, l'assistant,
+les hébergements, les thèmes, les modèles et l'installeur de QuarkyzCode.
+
+Vous pouvez installer et utiliser QuarkyzCode gratuitement, pour un usage
+personnel ou professionnel.
+
+Vos projets sont à vous. Les modèles et le moteur de bot copiés dans vos projets
+peuvent y être utilisés, modifiés, publiés et vendus avec eux.
+
+Sans accord écrit de Quarkyz, vous ne pouvez pas redistribuer ces parties,
+les revendre, ni en faire un autre éditeur.
+
+QuarkyzCode est fourni en l'état, sans garantie.
+
+Les éléments d'autres auteurs gardent leur propre licence : Code - OSS
+(© Microsoft Corporation, licence MIT), la traduction française, les
+bibliothèques listées dans licenses/bibliotheques.txt et la police Bricolage
+Grotesque (SIL Open Font License). Rien ici ne limite les droits qu'elles donnent.
